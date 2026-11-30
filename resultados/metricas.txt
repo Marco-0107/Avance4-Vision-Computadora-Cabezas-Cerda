@@ -1,0 +1,88 @@
+### modelos_conocidos
+Imágenes: 24  |  modelos en vocabulario: 24  |  fuera de vocabulario: 0
+Acierto de MARCA (todas): 54.2 %
+Acierto de MARCA (en vocabulario): 54.2 %
+Acierto de MARCA (fuera de vocabulario): —
+Acierto de FAMILIA (en vocabulario): 54.2 %
+Predicciones de marca con conf >= 0,70: 16 (66.7 %), de ellas correctas 81.2 %
+Marca y familia incoherentes: 45.8 %
+
+Por modelo (aciertos marca / familia):
+  Hyundai Veloster       n=4   vocab=sí  marca 4/4    familia 4/4    -> Hyundai Veloster
+  Jeep Wrangler          n=4   vocab=sí  marca 3/4    familia 3/4    -> Jeep Wrangler
+  Nissan Leaf            n=4   vocab=sí  marca 2/4    familia 3/4    -> Nissan Leaf
+  Tesla Model S          n=4   vocab=sí  marca 1/4    familia 0/4    -> Toyota Corolla Cross
+  Toyota Camry           n=4   vocab=sí  marca 0/4    familia 0/4    -> Chrysler Town and Country
+  Volkswagen Beetle      n=4   vocab=sí  marca 3/4    familia 3/4    -> Volkswagen Beetle
+### originales
+Imágenes: 63  |  modelos en vocabulario: 27  |  fuera de vocabulario: 36
+Acierto de MARCA (todas): 14.3 %
+Acierto de MARCA (en vocabulario): 7.4 %
+Acierto de MARCA (fuera de vocabulario): 19.4 %
+Acierto de FAMILIA (en vocabulario): 0.0 %
+Predicciones de marca con conf >= 0,70: 37 (58.7 %), de ellas correctas 21.6 %
+Fuera de vocabulario: confianza media de familia 0.39; 19.4 % supera el umbral 0,60 (falsos positivos 'seguros')
+Marca y familia incoherentes: 71.4 %
+
+Por modelo (aciertos marca / familia):
+  Chery Tiggo            n=3   vocab=sí  marca 0/3    familia 0/3    -> Jeep Liberty
+  Chevrolet Groove       n=3   vocab=sí  marca 0/3    familia 0/3    -> Nissan Juke
+  Chevrolet Sail         n=3   vocab=sí  marca 0/3    familia 0/3    -> Cadillac SRX
+  Ford Territory         n=3   vocab=no  marca 0/3    familia —      -> Nissan Juke
+  Hyundai Accent         n=3   vocab=sí  marca 0/3    familia 0/3    -> Plymouth Neon
+  Hyundai Tucson         n=3   vocab=sí  marca 0/3    familia 0/3    -> Mazda Tribute
+  JAC T8                 n=3   vocab=no  marca 0/3    familia —      -> Jeep Liberty
+  Kia Frontier           n=3   vocab=no  marca 0/3    familia —      -> Volkswagen Golf
+  Kia Morning            n=3   vocab=sí  marca 0/3    familia 0/3    -> FIAT 500
+  Kia Rio                n=3   vocab=sí  marca 0/3    familia 0/3    -> Ford Focus
+  Kia Soluto             n=3   vocab=no  marca 0/3    familia —      -> Honda Odyssey
+  MG ZS                  n=3   vocab=no  marca 0/3    familia —      -> Nissan Juke
+  Mitsubishi L200        n=3   vocab=no  marca 0/3    familia —      -> Scion xD
+  Nissan NP300           n=3   vocab=no  marca 2/3    familia —      -> Nissan NV
+  Nissan Versa           n=3   vocab=no  marca 0/3    familia —      -> Chevrolet Spark
+  Peugeot Partner        n=3   vocab=no  marca 0/3    familia —      -> Chevrolet Monte Carlo
+  Suzuki Baleno          n=3   vocab=no  marca 3/3    familia —      -> Scion xD
+  Suzuki Swift           n=3   vocab=sí  marca 2/3    familia 0/3    -> Hyundai Elantra Touring
+  Toyota Hilux           n=3   vocab=no  marca 2/3    familia —      -> Dodge Ram Pickup 3500
+  Toyota Land Cruiser    n=3   vocab=no  marca 0/3    familia —      -> Toyota Sequoia
+  Toyota RAV4            n=3   vocab=sí  marca 0/3    familia 0/3    -> Toyota 4Runner
+### noche
+Imágenes: 12  |  modelos en vocabulario: 12  |  fuera de vocabulario: 0
+Acierto de MARCA (todas): 91.7 %
+Acierto de MARCA (en vocabulario): 91.7 %
+Acierto de MARCA (fuera de vocabulario): —
+Acierto de FAMILIA (en vocabulario): 91.7 %
+Predicciones de marca con conf >= 0,70: 11 (91.7 %), de ellas correctas 100.0 %
+Marca y familia incoherentes: 8.3 %
+### niebla_lluvia
+Imágenes: 12  |  modelos en vocabulario: 12  |  fuera de vocabulario: 0
+Acierto de MARCA (todas): 75.0 %
+Acierto de MARCA (en vocabulario): 75.0 %
+Acierto de MARCA (fuera de vocabulario): —
+Acierto de FAMILIA (en vocabulario): 83.3 %
+Predicciones de marca con conf >= 0,70: 11 (91.7 %), de ellas correctas 81.8 %
+Marca y familia incoherentes: 16.7 %
+### desenfoque_movimiento
+Imágenes: 12  |  modelos en vocabulario: 12  |  fuera de vocabulario: 0
+Acierto de MARCA (todas): 75.0 %
+Acierto de MARCA (en vocabulario): 75.0 %
+Acierto de MARCA (fuera de vocabulario): —
+Acierto de FAMILIA (en vocabulario): 75.0 %
+Predicciones de marca con conf >= 0,70: 9 (75.0 %), de ellas correctas 100.0 %
+Marca y familia incoherentes: 16.7 %
+### baja_resolucion
+Imágenes: 12  |  modelos en vocabulario: 12  |  fuera de vocabulario: 0
+Acierto de MARCA (todas): 50.0 %
+Acierto de MARCA (en vocabulario): 50.0 %
+Acierto de MARCA (fuera de vocabulario): —
+Acierto de FAMILIA (en vocabulario): 25.0 %
+Predicciones de marca con conf >= 0,70: 8 (66.7 %), de ellas correctas 62.5 %
+Marca y familia incoherentes: 58.3 %
+### oclusion_parcial
+Imágenes: 12  |  modelos en vocabulario: 12  |  fuera de vocabulario: 0
+Acierto de MARCA (todas): 16.7 %
+Acierto de MARCA (en vocabulario): 16.7 %
+Acierto de MARCA (fuera de vocabulario): —
+Acierto de FAMILIA (en vocabulario): 16.7 %
+Predicciones de marca con conf >= 0,70: 5 (41.7 %), de ellas correctas 40.0 %
+Marca y familia incoherentes: 75.0 %

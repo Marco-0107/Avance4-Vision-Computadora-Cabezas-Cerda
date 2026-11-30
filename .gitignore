@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+yolov8s.pt
+.ipynb_checkpoints/

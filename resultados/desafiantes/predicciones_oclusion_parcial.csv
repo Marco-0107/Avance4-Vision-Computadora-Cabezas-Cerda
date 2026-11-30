@@ -1,0 +1,13 @@
+imagen,n_vehiculos,marca_pred,conf_marca,familia_pred,conf_familia,top3_marca,top3_familia,coherente,sin_detector
+oclusion_parcial/Hyundai_Veloster__wikimedia__calle__0001.jpg,5,Suzuki,0.957,Volkswagen Beetle,0.2252,Suzuki 0.96 | Chevrolet 0.02 | Chrysler 0.01,Volkswagen Beetle 0.23 | Volvo C30 0.17 | Ferrari California 0.09,False,False
+oclusion_parcial/Hyundai_Veloster__wikimedia__calle__0002.jpg,1,Lamborghini,0.8343,Suzuki Swift,0.207,Lamborghini 0.83 | Maybach 0.05 | Rolls Royce 0.04,Suzuki Swift 0.21 | Aston Martin Virage 0.19 | Audi S5 0.19,False,False
+oclusion_parcial/Hyundai_Veloster__wikimedia__calle__0003.jpg,3,Suzuki,0.5944,Audi 100,0.0871,Suzuki 0.59 | Volkswagen 0.13 | Bentley 0.10,Audi 100 0.09 | Dodge Durango 0.07 | Chevrolet Express 0.06,False,False
+oclusion_parcial/Hyundai_Veloster__wikimedia__calle__0004.jpg,2,Spyker,0.2645,Chevrolet Sail,0.2337,Spyker 0.26 | Dodge 0.15 | Lamborghini 0.14,Chevrolet Sail 0.23 | Spyker C8 0.16 | Toyota Rav4 0.13,False,False
+oclusion_parcial/Jeep_Wrangler__wikimedia__calle__0001.jpg,2,GMC,0.3504,Toyota Rav,0.1354,GMC 0.35 | Chevrolet 0.32 | Jeep 0.13,Toyota Rav 0.14 | HUMMER H3T 0.10 | GMC Savana 0.09,False,False
+oclusion_parcial/Jeep_Wrangler__wikimedia__calle__0002.jpg,4,Jeep,0.9999,Jeep Wrangler,0.6009,Jeep 1.00 | AM General 0.00 | HUMMER 0.00,Jeep Wrangler 0.60 | HUMMER H3T 0.20 | HUMMER H2 0.14,True,False
+oclusion_parcial/Jeep_Wrangler__wikimedia__calle__0004.jpg,3,Jeep,0.9686,Jeep Wrangler,0.8351,Jeep 0.97 | Chevrolet 0.02 | GMC 0.00,Jeep Wrangler 0.84 | HUMMER H3T 0.04 | Jeep Patriot 0.02,True,False
+oclusion_parcial/Nissan_Leaf__wikimedia__calle__0002.jpg,4,Chevrolet,0.4457,Chevrolet Sail,0.1864,Chevrolet 0.45 | Nissan 0.33 | Tesla 0.08,Chevrolet Sail 0.19 | Nissan Leaf 0.17 | Scion xD 0.13,True,False
+oclusion_parcial/Nissan_Leaf__wikimedia__calle__0004.jpg,2,Lamborghini,0.4051,Mitsubishi Lancer,0.4467,Lamborghini 0.41 | Chevrolet 0.26 | Dodge 0.13,Mitsubishi Lancer 0.45 | Chevrolet Sonic 0.10 | Chevrolet Sail 0.09,False,False
+oclusion_parcial/Volkswagen_Beetle__wikimedia__calle__0001.jpg,1,Maybach,0.7989,Kia Morning,0.2408,Maybach 0.80 | BMW 0.08 | Audi 0.06,Kia Morning 0.24 | Toyota Corolla Cross 0.13 | Peugeot 301 Vti 0.10,False,False
+oclusion_parcial/Volkswagen_Beetle__wikimedia__calle__0002.jpg,2,BMW,0.6097,Suzuki Kizashi,0.2035,BMW 0.61 | Suzuki 0.13 | MINI 0.10,Suzuki Kizashi 0.20 | Cadillac CTS V 0.16 | Chevrolet Cobalt SS 0.09,False,False
+oclusion_parcial/Volkswagen_Beetle__wikimedia__calle__0003.jpg,2,Rolls Royce,0.313,Toyota Corolla Cross,0.1638,Rolls Royce 0.31 | Bentley 0.13 | Chevrolet 0.12,Toyota Corolla Cross 0.16 | Citroen Berlingo 0.16 | Kia Morning 0.11,False,False

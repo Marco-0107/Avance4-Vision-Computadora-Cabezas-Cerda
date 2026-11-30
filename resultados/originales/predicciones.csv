@@ -1,0 +1,64 @@
+imagen,n_vehiculos,marca_pred,conf_marca,familia_pred,conf_familia,top3_marca,top3_familia,coherente,sin_detector
+Chery_Tiggo/wikimedia__calle__0045.jpg,1,Ford,0.3642,Jeep Liberty,0.2492,Ford 0.36 | McLaren 0.25 | Nissan 0.24,Jeep Liberty 0.25 | Jeep Compass 0.18 | BMW X3 0.09,False,False
+Chery_Tiggo/wikimedia__elevada_cctv__0001.jpg,1,Hyundai,0.4952,Toyota Sequoia,0.3906,Hyundai 0.50 | Infiniti 0.28 | Nissan 0.20,Toyota Sequoia 0.39 | Hyundai Elantra Touring 0.12 | Infiniti QX56 0.12,False,False
+Chery_Tiggo/wikimedia__elevada_cctv__0002.jpg,1,Suzuki,0.4878,BMW X6,0.1095,Suzuki 0.49 | Chery 0.27 | Toyota 0.12,BMW X6 0.11 | Volvo XC90 0.09 | Nissan Juke 0.08,False,False
+Chevrolet_Groove/wikimedia__calle__0008.jpg,3,Toyota,0.8863,Toyota Sequoia,0.6312,Toyota 0.89 | Hyundai 0.03 | Infiniti 0.03,Toyota Sequoia 0.63 | Hyundai Tucson 0.11 | Nissan Juke 0.04,True,False
+Chevrolet_Groove/wikimedia__calle__0035.jpg,2,Hyundai,0.5446,Nissan Juke,0.1351,Hyundai 0.54 | Kia 0.18 | Infiniti 0.12,Nissan Juke 0.14 | Jeep Grand Cherokee 0.07 | Hyundai Azera 0.07,False,False
+Chevrolet_Groove/wikimedia__elevada_cctv__0001.jpg,3,Dodge,0.7786,Nissan Juke,0.1886,Dodge 0.78 | Chevrolet 0.06 | Jeep 0.06,Nissan Juke 0.19 | BMW X3 0.16 | BMW X6 0.16,False,False
+Chevrolet_Sail/wikimedia__calle__0025.jpg,2,Suzuki,0.7434,Cadillac SRX,0.3411,Suzuki 0.74 | Cadillac 0.11 | GMC 0.07,Cadillac SRX 0.34 | Honda Odyssey 0.13 | Acura ZDX 0.08,False,False
+Chevrolet_Sail/wikimedia__calle__0027.jpg,3,Suzuki,0.9976,Suzuki Aerio,0.3272,Suzuki 1.00 | Ford 0.00 | Cadillac 0.00,Suzuki Aerio 0.33 | Suzuki SX4 0.19 | Hyundai Elantra Touring 0.14,True,False
+Chevrolet_Sail/wikimedia__calle__0032.jpg,1,Scion,0.3838,Scion xD,0.3665,Scion 0.38 | Fiat 0.16 | Hyundai 0.13,Scion xD 0.37 | Volvo C30 0.20 | Suzuki SX4 0.10,True,False
+Ford_Territory/wikimedia__elevada_cctv__0003.jpg,1,Hyundai,0.9187,Toyota Corolla Cross,0.2214,Hyundai 0.92 | Nissan 0.08 | Volvo 0.00,Toyota Corolla Cross 0.22 | Nissan Juke 0.15 | Infiniti QX56 0.12,False,False
+Ford_Territory/wikimedia__elevada_cctv__0005.jpg,1,Nissan,0.9917,Nissan Juke,0.7868,Nissan 0.99 | Infiniti 0.01 | Subaru 0.00,Nissan Juke 0.79 | Buick Enclave 0.11 | Toyota Sequoia 0.05,True,False
+Ford_Territory/wikimedia__elevada_cctv__0006.jpg,1,Nissan,0.7386,Nissan Juke,0.6493,Nissan 0.74 | Chery 0.13 | Infiniti 0.05,Nissan Juke 0.65 | Hyundai Tucson 0.06 | Hyundai Azera 0.05,True,False
+Hyundai_Accent/wikimedia__calle__0002.jpg,1,Plymouth,0.9077,Plymouth Neon,0.6763,Plymouth 0.91 | Acura 0.03 | Ford 0.02,Plymouth Neon 0.68 | Dodge Caravan 0.08 | Audi 100 0.04,True,False
+Hyundai_Accent/wikimedia__calle__0003.jpg,1,HUMMER,0.5048,Chevrolet Sail,0.15,HUMMER 0.50 | Chevrolet 0.24 | Fiat 0.11,Chevrolet Sail 0.15 | Dodge Ram Pickup 3500 0.12 | Toyota Rav 0.06,False,False
+Hyundai_Accent/wikimedia__elevada_cctv__0001.jpg,3,Audi,0.4809,Plymouth Neon,0.5844,Audi 0.48 | Plymouth 0.30 | Acura 0.21,Plymouth Neon 0.58 | Dodge Caravan 0.10 | Geo Metro 0.05,False,False
+Hyundai_Tucson/wikimedia__calle__0008.jpg,2,Mazda,0.2689,Mazda Tribute,0.3868,Mazda 0.27 | Chevrolet 0.23 | Volvo 0.21,Mazda Tribute 0.39 | Volvo XC90 0.13 | Hyundai Tucson 0.05,True,False
+Hyundai_Tucson/wikimedia__calle__0025.jpg,1,Suzuki,0.4823,Buick Rainier,0.2562,Suzuki 0.48 | Hyundai 0.31 | Buick 0.18,Buick Rainier 0.26 | Volvo XC90 0.12 | Suzuki Aerio 0.09,False,False
+Hyundai_Tucson/wikimedia__calle__0045.jpg,1,Daewoo,0.9229,Dodge Durango,0.3385,Daewoo 0.92 | Mazda 0.05 | Chrysler 0.01,Dodge Durango 0.34 | Buick Rainier 0.14 | Volvo XC90 0.14,False,False
+JAC_T8/wikimedia__calle__0002.jpg,1,Nissan,0.807,Jeep Liberty,0.522,Nissan 0.81 | Chrysler 0.07 | Ford 0.07,Jeep Liberty 0.52 | Toyota Sequoia 0.03 | Isuzu Ascender 0.03,False,False
+JAC_T8/wikimedia__calle__0004.jpg,1,Ford,0.6687,Ford F 450 Super Duty,0.2151,Ford 0.67 | Hyundai 0.30 | Suzuki 0.02,Ford F 450 Super Duty 0.22 | Ford Edge 0.12 | Hyundai Creta 0.10,True,False
+JAC_T8/wikimedia__calle__0008.jpg,1,Cadillac,0.8944,Daewoo Nubira,0.1868,Cadillac 0.89 | Jac 0.07 | BMW 0.02,Daewoo Nubira 0.19 | Buick Rainier 0.14 | Volkswagen Golf 0.12,False,False
+Kia_Frontier/wikimedia__calle__0053.jpg,1,Ford,0.9671,Volkswagen Golf,0.2227,Ford 0.97 | Dodge 0.01 | Audi 0.01,Volkswagen Golf 0.22 | Dodge Sprinter 0.12 | Dodge Ram Pickup 3500 0.11,False,False
+Kia_Frontier/wikimedia__calle__0054.jpg,2,Chevrolet,0.8614,Citroen Berlingo,0.3463,Chevrolet 0.86 | Kia 0.08 | Volkswagen 0.03,Citroen Berlingo 0.35 | Kia Rio 0.26 | Kia Morning 0.16,False,False
+Kia_Frontier/wikimedia__elevada_cctv__0001.jpg,3,Spyker,0.4633,Spyker C8,0.3175,Spyker 0.46 | Lamborghini 0.19 | Dodge 0.11,Spyker C8 0.32 | Lamborghini Reventon 0.10 | Aston Martin V8 Vantage 0.07,True,False
+Kia_Morning/wikimedia__calle__0003.jpg,1,Fiat,0.8007,FIAT 500,0.4294,Fiat 0.80 | Chrysler 0.06 | Daewoo 0.04,FIAT 500 0.43 | Honda Odyssey 0.18 | Chevrolet Spark 0.11,True,False
+Kia_Morning/wikimedia__calle__0048.jpg,3,Maybach,0.9944,Daewoo Nubira,0.3374,Maybach 0.99 | Buick 0.00 | Daewoo 0.00,Daewoo Nubira 0.34 | Buick Enclave 0.13 | Ford Freestar 0.13,False,False
+Kia_Morning/wikimedia__elevada_cctv__0001.jpg,1,Suzuki,0.7073,Hyundai Elantra Touring,0.2154,Suzuki 0.71 | Dodge 0.11 | Chrysler 0.07,Hyundai Elantra Touring 0.22 | Daewoo Nubira 0.14 | Dodge Charger SRT 8 0.12,False,False
+Kia_Rio/wikimedia__calle__0009.jpg,5,Suzuki,0.6478,Ford Focus,0.2504,Suzuki 0.65 | Ford 0.21 | Daewoo 0.06,Ford Focus 0.25 | Hyundai Elantra Touring 0.20 | Buick Enclave 0.11,False,False
+Kia_Rio/wikimedia__calle__0032.jpg,1,Audi,0.7476,Plymouth Neon,0.6072,Audi 0.75 | Plymouth 0.13 | Daewoo 0.05,Plymouth Neon 0.61 | Audi 100 0.15 | Suzuki Aerio 0.07,False,False
+Kia_Rio/wikimedia__calle__0046.jpg,1,Chrysler,0.4968,Suzuki SX4,0.1927,Chrysler 0.50 | Buick 0.24 | Suzuki 0.14,Suzuki SX4 0.19 | Hyundai Elantra Touring 0.10 | Buick Enclave 0.09,False,False
+Kia_Soluto/wikimedia__calle__0010.jpg,4,Hyundai,0.7816,Honda Odyssey,0.2254,Hyundai 0.78 | Mitsubishi 0.09 | Nissan 0.07,Honda Odyssey 0.23 | Chevrolet Sonic 0.22 | Scion xD 0.16,False,False
+Kia_Soluto/wikimedia__calle__0011.jpg,1,Suzuki,0.6352,Mitsubishi Lancer,0.2105,Suzuki 0.64 | Mercedes Benz 0.24 | Buick 0.05,Mitsubishi Lancer 0.21 | Audi S4 0.18 | BMW M5 0.13,False,False
+Kia_Soluto/wikimedia__calle__0015.jpg,1,Jeep,0.8124,Hyundai Creta,0.1203,Jeep 0.81 | Dodge 0.05 | Mercedes Benz 0.04,Hyundai Creta 0.12 | Ford Edge 0.07 | Nissan 240SX 0.06,False,False
+MG_ZS/wikimedia__calle__0038.jpg,1,Mercedes Benz,0.9062,Nissan Juke,0.8357,Mercedes Benz 0.91 | Suzuki 0.03 | Hyundai 0.02,Nissan Juke 0.84 | Toyota Sequoia 0.06 | Scion xD 0.03,False,False
+MG_ZS/wikimedia__calle__0040.jpg,1,Fiat,0.813,Hyundai Azera,0.3478,Fiat 0.81 | BMW 0.14 | Hyundai 0.03,Hyundai Azera 0.35 | Chery Tiggo 0.15 | Toyota Camry 0.09,False,False
+MG_ZS/wikimedia__calle__0042.jpg,1,Hyundai,0.7751,Hyundai Creta,0.8159,Hyundai 0.78 | BMW 0.12 | Buick 0.04,Hyundai Creta 0.82 | Hyundai Tucson Tl 0.08 | Hyundai Veracruz 0.04,True,False
+Mitsubishi_L200/wikimedia__calle__0038.jpg,2,Chevrolet,0.7817,Scion xD,0.5131,Chevrolet 0.78 | Hyundai 0.05 | Nissan 0.05,Scion xD 0.51 | Chevrolet Avalanche 0.10 | Toyota Sequoia 0.03,False,False
+Mitsubishi_L200/wikimedia__elevada_cctv__0001.jpg,2,Ford,0.8362,Nissan NV,0.5616,Ford 0.84 | Nissan 0.16 | Suzuki 0.00,Nissan NV 0.56 | Nissan Juke 0.16 | BMW X3 0.07,False,False
+Mitsubishi_L200/wikimedia__elevada_cctv__0002.jpg,3,Ford,0.5204,Ford GT,0.4929,Ford 0.52 | Mitsubishi 0.16 | BMW 0.07,Ford GT 0.49 | Volvo 240 0.06 | HUMMER H2 0.05,True,False
+Nissan_NP300/wikimedia__calle__0025.jpg,1,Nissan,0.4877,Nissan NV,0.2449,Nissan 0.49 | Infiniti 0.24 | Kia 0.09,Nissan NV 0.24 | Nissan Leaf 0.16 | Lamborghini Diablo 0.09,True,False
+Nissan_NP300/wikimedia__elevada_cctv__0001.jpg,2,Cadillac,0.3774,Toyota Corolla Cross,0.3069,Cadillac 0.38 | Chevrolet 0.14 | Tesla 0.09,Toyota Corolla Cross 0.31 | BMW X6 0.15 | Nissan Juke 0.10,False,False
+Nissan_NP300/wikimedia__elevada_cctv__0004.jpg,2,Nissan,0.9997,Nissan Juke,0.1508,Nissan 1.00 | Toyota 0.00 | Kia 0.00,Nissan Juke 0.15 | Dodge Journey 0.12 | BMW X3 0.11,True,False
+Nissan_Versa/wikimedia__calle__0039.jpg,2,Suzuki,0.6766,Chevrolet Spark,0.2,Suzuki 0.68 | Hyundai 0.13 | Chevrolet 0.11,Chevrolet Spark 0.20 | Hyundai Elantra 0.15 | FIAT 500 0.12,False,False
+Nissan_Versa/wikimedia__calle__0044.jpg,1,Chevrolet,0.5907,Hyundai Veracruz,0.8433,Chevrolet 0.59 | Infiniti 0.24 | Suzuki 0.07,Hyundai Veracruz 0.84 | Nissan Leaf 0.06 | Chevrolet Sonic 0.05,False,False
+Nissan_Versa/wikimedia__elevada_cctv__0001.jpg,1,Mercedes Benz,0.6982,Maybach Landaulet,0.1756,Mercedes Benz 0.70 | Audi 0.12 | Hyundai 0.09,Maybach Landaulet 0.18 | Acura ZDX 0.13 | Chevrolet Spark 0.08,False,False
+Peugeot_Partner/wikimedia__elevada_cctv__0003.jpg,1,Geo,0.4517,Chevrolet Monte Carlo,0.3014,Geo 0.45 | Mercedes Benz 0.20 | Nissan 0.19,Chevrolet Monte Carlo 0.30 | Daewoo Nubira 0.28 | Geo Metro 0.10,False,False
+Peugeot_Partner/wikimedia__elevada_cctv__0004.jpg,1,Ford,0.9551,Audi 100,0.1945,Ford 0.96 | Chevrolet 0.02 | Suzuki 0.01,Audi 100 0.19 | Dodge Sprinter 0.16 | Lincoln Town Car 0.12,False,False
+Peugeot_Partner/wikimedia__elevada_cctv__0005.jpg,1,Chevrolet,0.992,Nissan NV,0.2948,Chevrolet 0.99 | Peugeot 0.00 | Nissan 0.00,Nissan NV 0.29 | Chevrolet Spark 0.16 | Chery Tiggo 0.08,False,False
+Suzuki_Baleno/wikimedia__calle__0025.jpg,1,Suzuki,0.823,Scion xD,0.6694,Suzuki 0.82 | Scion 0.08 | Mercedes Benz 0.03,Scion xD 0.67 | Toyota Sequoia 0.08 | Hyundai Elantra Touring 0.07,False,False
+Suzuki_Baleno/wikimedia__calle__0047.jpg,3,Suzuki,0.9994,Mercedes Benz S Class,0.1486,Suzuki 1.00 | Hyundai 0.00 | Mazda 0.00,Mercedes Benz S Class 0.15 | Mercedes Benz E Class 0.11 | Infiniti G Coupe IPL 0.09,False,False
+Suzuki_Baleno/wikimedia__elevada_cctv__0001.jpg,1,Suzuki,0.9981,Hyundai Elantra Touring,0.7318,Suzuki 1.00 | Toyota 0.00 | Mitsubishi 0.00,Hyundai Elantra Touring 0.73 | Volkswagen Golf 0.12 | Scion xD 0.09,False,False
+Suzuki_Swift/wikimedia__calle__0027.jpg,2,Infiniti,0.9913,Hyundai Elantra Touring,0.1775,Infiniti 0.99 | Suzuki 0.01 | Hyundai 0.00,Hyundai Elantra Touring 0.18 | Suzuki Swift 0.15 | BMW X5 0.06,False,False
+Suzuki_Swift/wikimedia__calle__0046.jpg,1,Suzuki,0.9226,Infiniti QX56,0.5672,Suzuki 0.92 | Scion 0.04 | Nissan 0.01,Infiniti QX56 0.57 | Toyota Sequoia 0.19 | Nissan Juke 0.12,False,False
+Suzuki_Swift/wikimedia__calle__0057.jpg,2,Suzuki,0.9161,Hyundai Elantra Touring,0.4,Suzuki 0.92 | Hyundai 0.05 | Tesla 0.02,Hyundai Elantra Touring 0.40 | Volkswagen Golf 0.10 | Suzuki Swift 0.07,False,False
+Toyota_Hilux/wikimedia__calle__0003.jpg,3,Toyota,0.9664,Dodge Ram Pickup 3500,0.1602,Toyota 0.97 | Ram 0.02 | Jeep 0.00,Dodge Ram Pickup 3500 0.16 | Dodge Journey 0.12 | Mazda Tribute 0.11,False,False
+Toyota_Hilux/wikimedia__elevada_cctv__0001.jpg,1,Jeep,0.4113,Jeep Patriot,0.4163,Jeep 0.41 | Land Rover 0.16 | Honda 0.11,Jeep Patriot 0.42 | GMC Terrain 0.12 | Jeep Liberty 0.12,True,False
+Toyota_Hilux/wikimedia__elevada_cctv__0002.jpg,2,Toyota,0.9254,Chevrolet Groove,0.2156,Toyota 0.93 | Ford 0.05 | Jeep 0.01,Chevrolet Groove 0.22 | Toyota Corolla Cross 0.16 | Ford Edge 0.11,False,False
+Toyota_Land_Cruiser/wikimedia__elevada_cctv__0001.jpg,2,Hyundai,0.7893,Toyota Sequoia,0.4222,Hyundai 0.79 | Toyota 0.21 | BMW 0.00,Toyota Sequoia 0.42 | Jeep Compass 0.15 | Toyota 4Runner 0.13,False,False
+Toyota_Land_Cruiser/wikimedia__elevada_cctv__0008.jpg,1,Dodge,0.7774,Ram C V,0.408,Dodge 0.78 | Ram 0.13 | Chrysler 0.04,Ram C V 0.41 | Toyota Sequoia 0.20 | Volkswagen Golf 0.05,False,False
+Toyota_Land_Cruiser/wikimedia__elevada_cctv__0012.jpg,1,Jeep,0.2551,Jeep Wrangler,0.4905,Jeep 0.26 | Toyota 0.20 | Renault 0.18,Jeep Wrangler 0.49 | Toyota Corolla Cross 0.22 | Jeep Liberty 0.15,True,False
+Toyota_RAV4/wikimedia__elevada_cctv__0005.jpg,1,GMC,0.5069,Toyota 4Runner,0.4809,GMC 0.51 | Hyundai 0.20 | Chevrolet 0.10,Toyota 4Runner 0.48 | Toyota Sequoia 0.10 | Chery Tiggo 0.08,False,False
+Toyota_RAV4/wikimedia__elevada_cctv__0006.jpg,1,Jeep,0.5777,Jeep Compass,0.1756,Jeep 0.58 | Chevrolet 0.29 | GMC 0.08,Jeep Compass 0.18 | Toyota Sequoia 0.17 | Jeep Grand Cherokee 0.12,True,False
+Toyota_RAV4/wikimedia__elevada_cctv__0007.jpg,5,Nissan,0.4951,Nissan NV,0.4094,Nissan 0.50 | Ford 0.30 | Dodge 0.10,Nissan NV 0.41 | Mercedes Benz Sprinter 0.11 | Ford F 450 Super Duty 0.10,True,False

@@ -1,0 +1,13 @@
+imagen,n_vehiculos,marca_pred,conf_marca,familia_pred,conf_familia,top3_marca,top3_familia,coherente,sin_detector
+niebla_lluvia/Hyundai_Veloster__wikimedia__calle__0001.jpg,4,BMW,0.4366,Hyundai Veloster,0.8488,BMW 0.44 | Ford 0.25 | Hyundai 0.24,Hyundai Veloster 0.85 | Ferrari FF 0.05 | Ferrari California 0.02,False,False
+niebla_lluvia/Hyundai_Veloster__wikimedia__calle__0002.jpg,1,Hyundai,0.9942,Hyundai Veloster,0.7172,Hyundai 0.99 | Tesla 0.00 | Ford 0.00,Hyundai Veloster 0.72 | Toyota Corolla Cross 0.15 | Ford Fiesta 0.05,True,False
+niebla_lluvia/Hyundai_Veloster__wikimedia__calle__0003.jpg,2,BMW,0.9486,BMW X5,0.1864,BMW 0.95 | Hyundai 0.03 | Dodge 0.01,BMW X5 0.19 | Chevrolet Traverse 0.14 | Hyundai Tucson 0.13,True,False
+niebla_lluvia/Hyundai_Veloster__wikimedia__calle__0004.jpg,1,Audi,0.7244,Chevrolet Sail,0.2168,Audi 0.72 | Chevrolet 0.06 | GMC 0.06,Chevrolet Sail 0.22 | Peugeot 301 Vti 0.14 | Chevrolet Sonic 0.13,False,False
+niebla_lluvia/Jeep_Wrangler__wikimedia__calle__0001.jpg,1,Jeep,0.9999,Jeep Wrangler,0.9746,Jeep 1.00 | HUMMER 0.00 | Rolls Royce 0.00,Jeep Wrangler 0.97 | Jeep Liberty 0.02 | HUMMER H3T 0.00,True,False
+niebla_lluvia/Jeep_Wrangler__wikimedia__calle__0002.jpg,3,Jeep,0.9993,Jeep Wrangler,0.9022,Jeep 1.00 | Chevrolet 0.00 | Rolls Royce 0.00,Jeep Wrangler 0.90 | Jeep Patriot 0.04 | Jeep Liberty 0.02,True,False
+niebla_lluvia/Jeep_Wrangler__wikimedia__calle__0004.jpg,2,Jeep,1.0,Jeep Wrangler,0.9961,Jeep 1.00 | HUMMER 0.00 | AM General 0.00,Jeep Wrangler 1.00 | HUMMER H3T 0.00 | Jeep Patriot 0.00,True,False
+niebla_lluvia/Nissan_Leaf__wikimedia__calle__0002.jpg,3,Nissan,0.9992,Nissan Leaf,0.5686,Nissan 1.00 | Chevrolet 0.00 | Scion 0.00,Nissan Leaf 0.57 | Scion xD 0.36 | Ford Fiesta 0.03,True,False
+niebla_lluvia/Nissan_Leaf__wikimedia__calle__0004.jpg,1,Nissan,1.0,Nissan Leaf,0.9554,Nissan 1.00 | Mitsubishi 0.00 | Mg 0.00,Nissan Leaf 0.96 | Scion xD 0.04 | Chevrolet Sonic 0.00,True,False
+niebla_lluvia/Volkswagen_Beetle__wikimedia__calle__0001.jpg,1,Volkswagen,0.7577,Volkswagen Beetle,0.9687,Volkswagen 0.76 | BMW 0.20 | Maybach 0.03,Volkswagen Beetle 0.97 | FIAT 500 0.01 | Toyota Corolla Cross 0.01,True,False
+niebla_lluvia/Volkswagen_Beetle__wikimedia__calle__0002.jpg,2,Volkswagen,0.9991,Volkswagen Beetle,0.9728,Volkswagen 1.00 | Nissan 0.00 | Chrysler 0.00,Volkswagen Beetle 0.97 | Scion xD 0.00 | Nissan Juke 0.00,True,False
+niebla_lluvia/Volkswagen_Beetle__wikimedia__calle__0003.jpg,1,Volkswagen,0.9971,Volkswagen Beetle,0.989,Volkswagen 1.00 | Nissan 0.00 | Chevrolet 0.00,Volkswagen Beetle 0.99 | Chrysler PT Cruiser 0.00 | Nissan Juke 0.00,True,False

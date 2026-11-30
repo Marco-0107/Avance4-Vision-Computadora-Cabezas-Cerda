@@ -1,0 +1,7 @@
+modelo_real,n,en_vocabulario,acierto_marca,acierto_familia,familia_mas_predicha
+Hyundai Veloster,4,sí,4/4,4/4,Hyundai Veloster
+Jeep Wrangler,4,sí,3/4,3/4,Jeep Wrangler
+Nissan Leaf,4,sí,2/4,3/4,Nissan Leaf
+Tesla Model S,4,sí,1/4,0/4,Toyota Corolla Cross
+Toyota Camry,4,sí,0/4,0/4,Chrysler Town and Country
+Volkswagen Beetle,4,sí,3/4,3/4,Volkswagen Beetle

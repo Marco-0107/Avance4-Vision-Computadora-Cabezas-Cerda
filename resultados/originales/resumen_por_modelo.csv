@@ -1,0 +1,22 @@
+modelo_real,n,en_vocabulario,acierto_marca,acierto_familia,familia_mas_predicha
+Chery Tiggo,3,sí,0/3,0/3,Jeep Liberty
+Chevrolet Groove,3,sí,0/3,0/3,Nissan Juke
+Chevrolet Sail,3,sí,0/3,0/3,Cadillac SRX
+Ford Territory,3,no,0/3,—,Nissan Juke
+Hyundai Accent,3,sí,0/3,0/3,Plymouth Neon
+Hyundai Tucson,3,sí,0/3,0/3,Mazda Tribute
+JAC T8,3,no,0/3,—,Jeep Liberty
+Kia Frontier,3,no,0/3,—,Volkswagen Golf
+Kia Morning,3,sí,0/3,0/3,FIAT 500
+Kia Rio,3,sí,0/3,0/3,Ford Focus
+Kia Soluto,3,no,0/3,—,Honda Odyssey
+MG ZS,3,no,0/3,—,Nissan Juke
+Mitsubishi L200,3,no,0/3,—,Scion xD
+Nissan NP300,3,no,2/3,—,Nissan NV
+Nissan Versa,3,no,0/3,—,Chevrolet Spark
+Peugeot Partner,3,no,0/3,—,Chevrolet Monte Carlo
+Suzuki Baleno,3,no,3/3,—,Scion xD
+Suzuki Swift,3,sí,2/3,0/3,Hyundai Elantra Touring
+Toyota Hilux,3,no,2/3,—,Dodge Ram Pickup 3500
+Toyota Land Cruiser,3,no,0/3,—,Toyota Sequoia
+Toyota RAV4,3,sí,0/3,0/3,Toyota 4Runner

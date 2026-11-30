@@ -1,0 +1,25 @@
+imagen,n_vehiculos,marca_pred,conf_marca,familia_pred,conf_familia,top3_marca,top3_familia,coherente,sin_detector
+Hyundai_Veloster/wikimedia__calle__0001.jpg,4,Hyundai,0.9979,Hyundai Veloster,0.8469,Hyundai 1.00 | Volvo 0.00 | BMW 0.00,Hyundai Veloster 0.85 | Ferrari California 0.04 | Ford Fiesta 0.04,True,False
+Hyundai_Veloster/wikimedia__calle__0002.jpg,1,Hyundai,0.9995,Hyundai Veloster,0.8516,Hyundai 1.00 | Kia 0.00 | Tesla 0.00,Hyundai Veloster 0.85 | Toyota Corolla Cross 0.08 | Ford Fiesta 0.03,True,False
+Hyundai_Veloster/wikimedia__calle__0003.jpg,2,Hyundai,1.0,Hyundai Veloster,0.4455,Hyundai 1.00 | Porsche 0.00 | Infiniti 0.00,Hyundai Veloster 0.45 | Hyundai Tucson 0.26 | BMW X5 0.06,True,False
+Hyundai_Veloster/wikimedia__calle__0004.jpg,1,Hyundai,0.8393,Hyundai Veloster,0.6253,Hyundai 0.84 | smart 0.04 | BMW 0.03,Hyundai Veloster 0.63 | Hyundai Accent 0.10 | smart fortwo 0.05,True,False
+Jeep_Wrangler/wikimedia__calle__0001.jpg,1,Jeep,1.0,Jeep Wrangler,0.9879,Jeep 1.00 | HUMMER 0.00 | Toyota 0.00,Jeep Wrangler 0.99 | Jeep Liberty 0.01 | Jeep Patriot 0.00,True,False
+Jeep_Wrangler/wikimedia__calle__0002.jpg,3,Jeep,1.0,Jeep Wrangler,0.9819,Jeep 1.00 | GMC 0.00 | HUMMER 0.00,Jeep Wrangler 0.98 | Jeep Patriot 0.01 | Jeep Liberty 0.00,True,False
+Jeep_Wrangler/wikimedia__calle__0003.jpg,3,Toyota,0.9999,Dodge Ram Pickup 3500,0.3991,Toyota 1.00 | Chevrolet 0.00 | Ford 0.00,Dodge Ram Pickup 3500 0.40 | Toyota Sequoia 0.18 | Ford F 150 0.06,False,False
+Jeep_Wrangler/wikimedia__calle__0004.jpg,3,Jeep,1.0,Jeep Wrangler,0.9975,Jeep 1.00 | HUMMER 0.00 | AM General 0.00,Jeep Wrangler 1.00 | Jeep Patriot 0.00 | HUMMER H3T 0.00,True,False
+Nissan_Leaf/wikimedia__calle__0001.jpg,1,Ford,0.3159,Nissan Leaf,0.589,Ford 0.32 | GMC 0.23 | Scion 0.13,Nissan Leaf 0.59 | Scion xD 0.25 | Ford Fiesta 0.09,False,False
+Nissan_Leaf/wikimedia__calle__0002.jpg,5,Nissan,1.0,Nissan Leaf,0.9789,Nissan 1.00 | Chevrolet 0.00 | Subaru 0.00,Nissan Leaf 0.98 | Scion xD 0.01 | Ford Fiesta 0.00,True,False
+Nissan_Leaf/wikimedia__calle__0003.jpg,2,Scion,0.3946,Jaguar XK XKR,0.1088,Scion 0.39 | Toyota 0.31 | Volkswagen 0.12,Jaguar XK XKR 0.11 | Chevrolet Camaro 0.09 | Scion xD 0.09,False,False
+Nissan_Leaf/wikimedia__calle__0004.jpg,1,Nissan,1.0,Nissan Leaf,0.9875,Nissan 1.00 | Ford 0.00 | Mitsubishi 0.00,Nissan Leaf 0.99 | Ford Fiesta 0.01 | Scion xD 0.00,True,False
+Tesla_Model_S/wikimedia__calle__0002.jpg,1,Lamborghini,0.178,Toyota Corolla Cross,0.2223,Lamborghini 0.18 | Suzuki 0.17 | Nissan 0.16,Toyota Corolla Cross 0.22 | Jeep Liberty 0.07 | Toyota Rav 0.06,False,False
+Tesla_Model_S/wikimedia__calle__0003.jpg,2,Eagle,0.5055,Hyundai Tucson Tl,0.1233,Eagle 0.51 | Tesla 0.41 | BMW 0.05,Hyundai Tucson Tl 0.12 | Tesla Model S 0.10 | BMW M6 0.09,False,False
+Tesla_Model_S/wikimedia__calle__0004.jpg,1,Tesla,0.8564,Acura RL,0.6468,Tesla 0.86 | Acura 0.12 | Jaguar 0.01,Acura RL 0.65 | Honda Accord 0.07 | Mercedes Benz E Class 0.05,False,False
+Tesla_Model_S/wikimedia__elevada_cctv__0001.jpg,1,Ferrari,0.7823,Ferrari 458 Italia,0.1774,Ferrari 0.78 | Lamborghini 0.16 | Ford 0.04,Ferrari 458 Italia 0.18 | Lamborghini Aventador 0.17 | Ford GT 0.13,True,False
+Toyota_Camry/wikimedia__calle__0001.jpg,1,Hyundai,0.5735,Chrysler Town and Country,0.2383,Hyundai 0.57 | Acura 0.12 | Audi 0.09,Chrysler Town and Country 0.24 | Mercedes Benz E Class 0.16 | Mercedes Benz S Class 0.15,False,False
+Toyota_Camry/wikimedia__calle__0002.jpg,1,Suzuki,0.7488,Buick Verano,0.2551,Suzuki 0.75 | Buick 0.20 | Toyota 0.02,Buick Verano 0.26 | Honda Odyssey 0.25 | BMW M5 0.20,False,False
+Toyota_Camry/wikimedia__calle__0003.jpg,1,Honda,0.6092,Hyundai Genesis,0.1695,Honda 0.61 | Hyundai 0.24 | Acura 0.08,Hyundai Genesis 0.17 | Honda Accord 0.16 | Hyundai Elantra Touring 0.16,False,False
+Toyota_Camry/wikimedia__calle__0004.jpg,2,Honda,0.5368,BMW M5,0.3868,Honda 0.54 | Toyota 0.36 | Chevrolet 0.09,BMW M5 0.39 | Honda Odyssey 0.31 | Toyota Camry 0.10,False,False
+Volkswagen_Beetle/wikimedia__calle__0001.jpg,1,Volkswagen,0.9994,Volkswagen Beetle,0.9892,Volkswagen 1.00 | Volvo 0.00 | BMW 0.00,Volkswagen Beetle 0.99 | FIAT 500 0.01 | Chrysler PT Cruiser 0.00,True,False
+Volkswagen_Beetle/wikimedia__calle__0002.jpg,1,Volkswagen,1.0,Volkswagen Beetle,0.9897,Volkswagen 1.00 | Nissan 0.00 | Porsche 0.00,Volkswagen Beetle 0.99 | MINI Cooper 0.00 | Nissan Juke 0.00,True,False
+Volkswagen_Beetle/wikimedia__calle__0003.jpg,1,Volkswagen,1.0,Volkswagen Beetle,0.9982,Volkswagen 1.00 | Nissan 0.00 | Chevrolet 0.00,Volkswagen Beetle 1.00 | Nissan Juke 0.00 | Chrysler PT Cruiser 0.00,True,False
+Volkswagen_Beetle/wikimedia__calle__0004.jpg,4,Chevrolet,0.4188,Scion xD,0.3464,Chevrolet 0.42 | MINI 0.22 | Nissan 0.14,Scion xD 0.35 | Nissan Leaf 0.29 | Chevrolet Spark 0.10,False,False

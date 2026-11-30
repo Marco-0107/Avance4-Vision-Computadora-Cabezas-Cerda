@@ -1,0 +1,13 @@
+imagen,n_vehiculos,marca_pred,conf_marca,familia_pred,conf_familia,top3_marca,top3_familia,coherente,sin_detector
+desenfoque_movimiento/Hyundai_Veloster__wikimedia__calle__0001.jpg,4,Lamborghini,0.4958,Hyundai Veloster,0.3606,Lamborghini 0.50 | Hyundai 0.17 | Bentley 0.12,Hyundai Veloster 0.36 | Ferrari California 0.15 | McLaren MP4 12C 0.06,False,False
+desenfoque_movimiento/Hyundai_Veloster__wikimedia__calle__0002.jpg,1,Hyundai,0.9841,Hyundai Veloster,0.7523,Hyundai 0.98 | Volkswagen 0.01 | Porsche 0.00,Hyundai Veloster 0.75 | Hyundai Azera 0.07 | Ford Fiesta 0.04,True,False
+desenfoque_movimiento/Hyundai_Veloster__wikimedia__calle__0003.jpg,2,Hyundai,0.9983,Hyundai Sonata,0.2945,Hyundai 1.00 | Chevrolet 0.00 | Daewoo 0.00,Hyundai Sonata 0.29 | Hyundai Tucson 0.27 | Hyundai Veloster 0.09,True,False
+desenfoque_movimiento/Hyundai_Veloster__wikimedia__calle__0004.jpg,0,Dodge,0.3631,Volkswagen Golf,0.175,Dodge 0.36 | Hyundai 0.29 | smart 0.13,Volkswagen Golf 0.17 | Mitsubishi Lancer 0.11 | FIAT 500 Abarth 0.05,False,True
+desenfoque_movimiento/Jeep_Wrangler__wikimedia__calle__0001.jpg,1,Jeep,0.9903,Jeep Wrangler,0.7626,Jeep 0.99 | Mazda 0.00 | Toyota 0.00,Jeep Wrangler 0.76 | Jeep Liberty 0.13 | GMC Canyon 0.03,True,False
+desenfoque_movimiento/Jeep_Wrangler__wikimedia__calle__0002.jpg,2,Dodge,0.5986,Dodge Caravan,0.2264,Dodge 0.60 | Plymouth 0.16 | Eagle 0.06,Dodge Caravan 0.23 | Isuzu Ascender 0.14 | Scion xD 0.12,True,False
+desenfoque_movimiento/Jeep_Wrangler__wikimedia__calle__0004.jpg,2,Jeep,0.7698,Jeep Wrangler,0.8864,Jeep 0.77 | Dodge 0.15 | Mazda 0.05,Jeep Wrangler 0.89 | Dodge Ram Pickup 3500 0.03 | Ford Ranger 0.01,True,False
+desenfoque_movimiento/Nissan_Leaf__wikimedia__calle__0002.jpg,2,Nissan,1.0,Nissan Leaf,0.9674,Nissan 1.00 | Chevrolet 0.00 | Citroen 0.00,Nissan Leaf 0.97 | Scion xD 0.01 | Suzuki Kizashi 0.01,True,False
+desenfoque_movimiento/Nissan_Leaf__wikimedia__calle__0004.jpg,1,Nissan,0.9998,Nissan Leaf,0.8447,Nissan 1.00 | Scion 0.00 | Ford 0.00,Nissan Leaf 0.84 | Scion xD 0.05 | Hyundai Azera 0.02,True,False
+desenfoque_movimiento/Volkswagen_Beetle__wikimedia__calle__0001.jpg,1,Volkswagen,0.9992,Volkswagen Beetle,0.8832,Volkswagen 1.00 | Hyundai 0.00 | Daewoo 0.00,Volkswagen Beetle 0.88 | FIAT 500 0.05 | Chevrolet Cobalt SS 0.01,True,False
+desenfoque_movimiento/Volkswagen_Beetle__wikimedia__calle__0002.jpg,1,Volkswagen,1.0,Volkswagen Beetle,0.8487,Volkswagen 1.00 | Nissan 0.00 | MINI 0.00,Volkswagen Beetle 0.85 | MINI Cooper 0.03 | Nissan Juke 0.02,True,False
+desenfoque_movimiento/Volkswagen_Beetle__wikimedia__calle__0003.jpg,1,Volkswagen,0.9999,Volkswagen Beetle,0.676,Volkswagen 1.00 | Chrysler 0.00 | Daewoo 0.00,Volkswagen Beetle 0.68 | Bentley Continental GT 0.05 | Nissan Juke 0.04,True,False

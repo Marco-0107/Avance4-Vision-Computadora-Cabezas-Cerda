@@ -1,0 +1,13 @@
+imagen,n_vehiculos,marca_pred,conf_marca,familia_pred,conf_familia,top3_marca,top3_familia,coherente,sin_detector
+baja_resolucion/Hyundai_Veloster__wikimedia__calle__0001.jpg,0,Chevrolet,0.1964,Geo Metro,0.3081,Chevrolet 0.20 | Lamborghini 0.16 | Toyota 0.16,Geo Metro 0.31 | Ferrari 458 Italia 0.27 | Audi TT RS 0.07,False,True
+baja_resolucion/Hyundai_Veloster__wikimedia__calle__0002.jpg,0,Chevrolet,0.6751,Chevrolet Silverado 2500HD,0.4699,Chevrolet 0.68 | GMC 0.19 | Audi 0.05,Chevrolet Silverado 2500HD 0.47 | Scion xD 0.15 | GMC Savana 0.11,True,True
+baja_resolucion/Hyundai_Veloster__wikimedia__calle__0003.jpg,0,Hyundai,0.2542,Chevrolet Traverse,0.2099,Hyundai 0.25 | Chevrolet 0.25 | Ford 0.12,Chevrolet Traverse 0.21 | HUMMER H2 0.19 | Chevrolet Silverado 1500 0.16,False,True
+baja_resolucion/Hyundai_Veloster__wikimedia__calle__0004.jpg,0,Chevrolet,0.4111,HUMMER H2,0.7685,Chevrolet 0.41 | Dodge 0.15 | Audi 0.09,HUMMER H2 0.77 | Ford F 450 Super Duty 0.08 | AM General Hummer 0.06,False,True
+baja_resolucion/Jeep_Wrangler__wikimedia__calle__0001.jpg,0,Jeep,0.9965,Jeep Wrangler,0.5396,Jeep 1.00 | GMC 0.00 | Chevrolet 0.00,Jeep Wrangler 0.54 | HUMMER H3T 0.16 | HUMMER H2 0.08,True,True
+baja_resolucion/Jeep_Wrangler__wikimedia__calle__0002.jpg,0,Jeep,0.9994,Jeep Wrangler,0.957,Jeep 1.00 | Audi 0.00 | HUMMER 0.00,Jeep Wrangler 0.96 | Jeep Patriot 0.02 | HUMMER H2 0.01,True,True
+baja_resolucion/Jeep_Wrangler__wikimedia__calle__0004.jpg,0,Jeep,0.992,Jeep Wrangler,0.9359,Jeep 0.99 | HUMMER 0.01 | AM General 0.00,Jeep Wrangler 0.94 | AM General Hummer 0.02 | HUMMER H3T 0.02,True,True
+baja_resolucion/Nissan_Leaf__wikimedia__calle__0002.jpg,0,Nissan,0.923,Scion xD,0.481,Nissan 0.92 | Chevrolet 0.08 | GMC 0.00,Scion xD 0.48 | Toyota Rav 0.07 | Chevrolet Silverado 1500 0.05,False,True
+baja_resolucion/Nissan_Leaf__wikimedia__calle__0004.jpg,0,Nissan,0.9905,Scion xD,0.904,Nissan 0.99 | Mitsubishi 0.00 | Scion 0.00,Scion xD 0.90 | Chevrolet Avalanche 0.02 | Mitsubishi Lancer 0.01,False,True
+baja_resolucion/Volkswagen_Beetle__wikimedia__calle__0001.jpg,0,BMW,0.8763,Chevrolet Monte Carlo,0.3406,BMW 0.88 | Volkswagen 0.11 | Mercedes Benz 0.00,Chevrolet Monte Carlo 0.34 | Suzuki Swift 0.15 | Daewoo Nubira 0.05,False,True
+baja_resolucion/Volkswagen_Beetle__wikimedia__calle__0002.jpg,0,Chevrolet,0.7024,Chevrolet HHR SS,0.2915,Chevrolet 0.70 | Scion 0.16 | Volkswagen 0.14,Chevrolet HHR SS 0.29 | Scion xD 0.14 | GMC Savana 0.13,True,True
+baja_resolucion/Volkswagen_Beetle__wikimedia__calle__0003.jpg,0,Chevrolet,0.9837,Rolls Royce Phantom,0.6076,Chevrolet 0.98 | Dodge 0.01 | Scion 0.00,Rolls Royce Phantom 0.61 | BMW 1 Series 0.11 | Dodge Magnum 0.04,False,True

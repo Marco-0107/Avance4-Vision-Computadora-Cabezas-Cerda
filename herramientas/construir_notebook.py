@@ -7,6 +7,7 @@ from nbclient import NotebookClient
 BASE = Path(__file__).resolve().parent.parent
 readme = (BASE / "README.md").read_text(encoding="utf-8")
 analisis = readme[readme.index("## Análisis de desempeño"):]
+datos = readme[readme.index("## Datos de prueba (nuevos)"):readme.index("## Análisis de desempeño")].strip()
 
 nb = nbf.v4.new_notebook()
 c = nb.cells
@@ -26,6 +27,7 @@ c.append(nbf.v4.new_markdown_cell("## 1. Carga de los modelos entrenados (Avance
 c.append(nbf.v4.new_code_cell("clf = ClasificadorVehiculos()\n"
                                "print('Marcas:', len(clf.marca.names), '| Familias:', len(clf.familia.names))\n"
                                "print('Ejemplo de clases de familia:', list(clf.familia.names.values())[:8])"))
+c.append(nbf.v4.new_markdown_cell(datos))
 c.append(nbf.v4.new_markdown_cell("## 2. Inferencia sobre los tres conjuntos de prueba\n"
                                   "Cada imagen anotada se guarda en `resultados/` junto con un `predicciones.csv`."))
 c.append(nbf.v4.new_code_cell("for conjunto in ['modelos_conocidos', 'originales', 'desafiantes']:\n"

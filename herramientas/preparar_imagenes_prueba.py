@@ -1,11 +1,13 @@
 """
 Arma el conjunto de imágenes de prueba (datos NUEVOS, no usados en el entrenamiento del Avance 3).
 
-- originales/: fotos reales de Wikimedia Commons (licencias libres) de 21 modelos del parque chileno,
+- originales/: se reutilizan fotos recolectadas en el proyecto de investigación VIU (FONDEF), en el que
+  participamos en paralelo: fotos reales de Wikimedia Commons (licencias libres, patentes y rostros
+  difuminados) de 21 modelos del parque chileno (más comunes y más robados según la AACH),
   3 por modelo, priorizando tomas elevadas, nocturnas y ángulos poco comunes. Incluye modelos que el
   clasificador conoce y modelos que NO están entre sus 196 clases (para ver cómo se comporta fuera de
   su vocabulario).
-- desafiantes/: versiones degradadas de 10 fotos de modelos conocidos, que simulan condiciones de una
+- desafiantes/: versiones degradadas de las 12 fotos de modelos conocidos bien clasificadas, que simulan condiciones de una
   cámara de pórtico: noche, niebla/lluvia, desenfoque de movimiento, baja resolución y oclusión parcial.
 """
 import csv, random, shutil
@@ -14,6 +16,7 @@ from pathlib import Path
 import cv2 as cv
 import numpy as np
 
+# carpeta local con el dataset recolectado en el proyecto VIU (no incluido en este repositorio)
 ORIGEN = Path(r"C:\Users\Marcuu\Desktop\VIAS_Entregas\Tarea_3_Dataset_Chile")
 DEST = Path(__file__).resolve().parent.parent / "imagenes_prueba"
 random.seed(42)

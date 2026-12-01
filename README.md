@@ -71,7 +71,9 @@ pip install -r requirements.txt
 │   └── creditos_imagenes.csv     # autor, licencia y URL de cada foto
 ├── resultados/                   # Imágenes anotadas, predicciones.csv y métricas por conjunto
 ├── ejemplos/                     # Imágenes de ejemplo para este README
-└── herramientas/preparar_imagenes_prueba.py
+└── herramientas/
+    ├── preparar_imagenes_prueba.py   # arma originales/ y genera desafiantes/ con OpenCV
+    └── construir_notebook.py        # genera y ejecuta el notebook
 ```
 
 ## Uso
@@ -104,14 +106,33 @@ es una Dodge Ram Pickup; el pipeline lo marca en naranjo para revisión.*
 
 ## Datos de prueba (nuevos)
 
-Ninguna imagen pertenece al conjunto de entrenamiento (Stanford Cars + recortes de la cámara del campus). Todas son
-fotos reales de **Wikimedia Commons** con licencia libre (CC BY, CC BY-SA, CC0 o dominio público); autor, licencia y
-enlace de cada una están en `imagenes_prueba/creditos_imagenes.csv`. Las patentes y rostros detectados se difuminaron.
+### Origen: aprovechamos la investigación del proyecto VIU
+
+En paralelo a esta asignatura participamos en un proyecto de investigación **VIU (FONDEF)** sobre identificación de
+vehículos. En ese proyecto investigamos qué modelos de autos son los **más comunes y los más robados en Chile**
+(ranking de la Asociación de Aseguradores de Chile, AACH) y recolectamos fotos reales de esos modelos desde
+**Wikimedia Commons**, con licencia libre y con patentes y rostros ya difuminados.
+
+Para el Avance 4 **reutilizamos esa información y esas fotos** como datos de prueba, porque cumplen justo lo que pide
+la evaluación:
+
+- **Son nuevas**: ninguna se usó para entrenar los modelos del Avance 3 (Stanford Cars + recortes de la cámara del
+  campus).
+- **Son desafiantes**: muestran los autos que de verdad circulan en Chile, fotografiados en la calle (no en la cámara
+  del campus), en ángulos distintos y con otros autos y personas en la escena. Además, varios de esos modelos no
+  existen entre las 196 clases del clasificador, lo que permite ver cómo se comporta frente a un auto que no conoce.
+
+Es decir, lo que se evalúa aquí son **los modelos en producción** del Avance 3; del proyecto VIU solo tomamos la
+selección de modelos y las fotos. Autor, licencia y enlace de cada foto están en `imagenes_prueba/creditos_imagenes.csv`.
+
+A esas fotos les sumamos fotos nuevas de modelos que el clasificador sí conoce (para tener una referencia con autos de
+su vocabulario) y versiones degradadas generadas por nosotros con OpenCV
+(`herramientas/preparar_imagenes_prueba.py`):
 
 | Conjunto | Imágenes | Por qué es desafiante |
 |---|---|---|
 | `modelos_conocidos/` | 24 (6 modelos x 4) | Modelos del vocabulario del clasificador, pero fotografiados en la calle, con otros autos y personas en la escena. |
-| `originales/` | 63 (21 modelos x 3) | Modelos más robados y más comunes en Chile (ranking AACH). 9 están en el vocabulario (aprendidos solo con la cámara del campus) y 12 no existen entre las 196 clases. Incluye tomas elevadas. |
+| `originales/` | 63 (21 modelos x 3) | Modelos más robados y más comunes en Chile (ranking AACH), seleccionados en el proyecto VIU. 9 están en el vocabulario (aprendidos solo con la cámara del campus) y 12 no existen entre las 196 clases. Incluye tomas elevadas. |
 | `desafiantes/` | 60 (12 fotos x 5) | Las 12 fotos de `modelos_conocidos` que el modelo clasificó **bien**, degradadas: noche, niebla y lluvia, desenfoque de movimiento, baja resolución (96 px) y oclusión parcial. |
 
 ## Análisis de desempeño
@@ -176,5 +197,6 @@ Robustez (las 12 fotos de partida tenían 100 % de acierto):
 Sobre modelos de su vocabulario con fotos similares a las de entrenamiento, el pipeline funciona bien y es robusto a
 la iluminación, la lluvia y el desenfoque moderado. Sus límites aparecen con el **cambio de dominio** (cámara del campus
 vs. fotos de calle), los **modelos fuera de vocabulario** y la **oclusión o baja resolución**. Las mejoras propuestas
-son: agregar fotos variadas de los modelos chilenos al entrenamiento, incorporar un umbral de rechazo
+son: agregar fotos variadas de los modelos chilenos al entrenamiento (justamente el dataset que se está construyendo
+en el proyecto VIU), incorporar un umbral de rechazo
 ("modelo desconocido") y entrenar con aumentos de oclusión y baja resolución.
